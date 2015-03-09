@@ -74,7 +74,13 @@ If you run "mpactread" with a filename, you will get 3D statistics for each of t
  Checking power normalization
  core average  =    1.0000000000013705     
  normalization is correct
+```
 
+### Output Summary
+
+A table of scalar values is printed each time you run "mpactread"
+
+```
 ==================================
        Statepoint Summary
 ==================================
