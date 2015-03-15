@@ -238,14 +238,22 @@ If you select the "2DA" option on the command line, you will get 2D assembly edi
 
 ##Selecting Distributions
 
-If you use the "dN" command line option (e.g. "d1", "d2", etc.) you will only get certain distributions printed to the output.
+If you use the "dN" command line option (e.g. "d1", "d2", etc.) you will only get certain distributions printed to the output.  This option is very useful for reducing the amount of output.
 
 First run "mpactread" without any command line arguments to see what distributions are available.
-
-This option is used to reduce the amount of output.
-
-For example, if you only wanted to see 1D edits of fuel temperatures, you would use the command line:
 ```
-mpactread output.h5 d3 1d
+ usage:  mpactread.exe [hdf5_file] {1D/2D/2DA/3D} {d1/d2/d3/d4/d5/d6}
+ possible distributions:
+   d1  pin_powers
+   d2  pin_fueltemps
+   d3  pin_cladtemps
+   d4  pin_modtemps
+   d5  pin_moddens
+   d6  pin_exposures
+```
+
+For example, "d2" corresponds to fuel temperatures.  If you only wanted to see 1D edits of fuel temperatures, you would use the command line:
+```
+mpactread output.h5 d2 1d
 ```
 
