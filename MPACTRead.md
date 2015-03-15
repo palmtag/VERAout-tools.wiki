@@ -3,13 +3,14 @@ The "mpactread" utility will read a VERAOut HDF file created by MPACT and produc
 ## Command Line Options
 If you run "mpactread" without any filename, you will see a list of the command line options available:
 ```
- usage:  mpactread.exe [hdf5_file] {1D/2D/2DA/3D} {d1/d2/d3/d4/d5}
+ usage:  mpactread.exe [hdf5_file] {1D/2D/2DA/3D} {d1/d2/d3/d4/d5/d6}
  possible distributions:
-   d1  pin_fueltemps
-   d2  pin_moddens
-   d3  pin_modtemps
-   d4  pin_cladtemps
-   d5  pin_powers
+   d1  pin_powers
+   d2  pin_fueltemps
+   d3  pin_cladtemps
+   d4  pin_modtemps
+   d5  pin_moddens
+   d6  pin_exposures
 ```
 
 You can produce 1D, 2D, 2D assembly, and 3D edits of the distributions.
