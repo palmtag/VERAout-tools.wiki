@@ -6,7 +6,7 @@ Check the HDF website for the latest version number.
 Get the source:  (all operating systems)
 
 ```
-  HVER=hdf5-1.8.13    # latest source on 2014/07/20
+  HVER=hdf5-1.8.16    # latest source on 2015/12/20
   wget http://www.hdfgroup.org/ftp/HDF5/current/src/$HVER.tar.gz
   tar vxfz  $HVER.tar.gz
   cd $HVER
