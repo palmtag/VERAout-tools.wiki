@@ -14,8 +14,13 @@ Get the source:  (all operating systems)
 
 Install on Linux machines:
 ```
-  ./configure --enable-fortran --enable-cxx --prefix=/opt/hdf5
+  ./configure --enable-fortran --enable-cxx --prefix=/opt/hdf5 
+           --with-zlib=/cygdrive/c/usr/include,/cygdrive/c/usr/lib
   make
   make check
   sudo make install
 ```
+
+The ZLIB compression option is necessary to read MPACT restart files.
+
+Users should confirm that they have ZLIB installed and the paths are correct.
