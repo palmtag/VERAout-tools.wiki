@@ -12,6 +12,13 @@ Get the source:  (all operating systems)
   cd $HVER
 ```
 
+```
+  HVER=hdf5-1.8.21     # stable version 12/10/2020
+  wget https://support.hdfgroup.org/ftp/HDF5/releases/hdf5-1.8/hdf5-1.8.21/src/$HVER.tar.gz
+  tar vxfz  $HVER.tar.gz
+  cd $HVER
+'''
+
 Install on Linux machines:
 ```
   ./configure --enable-fortran --enable-cxx --prefix=/opt/hdf5 
