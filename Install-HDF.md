@@ -5,8 +5,8 @@ Check the HDF website for the latest version number.
 
 Get the source:  (all operating systems)
 ```
-  HVER=hdf5-1.8.21     # stable version 12/10/2020
-  wget https://support.hdfgroup.org/ftp/HDF5/releases/hdf5-1.8/hdf5-1.8.21/src/$HVER.tar.gz
+  HVER=hdf5-1.8.22     # stable version 8/10/2022
+  wget https://support.hdfgroup.org/ftp/HDF5/releases/hdf5-1.8/$HVER/src/$HVER.tar.gz
   tar vxfz  $HVER.tar.gz
   cd $HVER
 ```
